@@ -1,0 +1,15 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: aliceblue;
+    text-align: center;
+    padding: 50px;
+}
+h1{
+    color: purple;
+}
+p{
+    font-size: 18px;
+}
+a{
+    color: blue;
+}
